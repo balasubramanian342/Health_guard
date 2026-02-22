@@ -1,0 +1,16 @@
+# Ignore ML datasets
+Member-Risk-Stratification-and-Care-Management/healthcare-risk-ml/data/data/raw/
+Member-Risk-Stratification-and-Care-Management/healthcare-risk-ml/data/data/processed/
+Member-Risk-Stratification-and-Care-Management/healthcare-risk-ml/data/data/output/
+
+# Ignore large file types
+*.zip
+*.parquet
+# PostgreSQL data
+Member-Risk-Stratification-and-Care-Management/database/data/
+
+# Large raw data
+Member-Risk-Stratification-and-Care-Management/healthcare-risk-ml/data/
+
+# Logs
+*.log
